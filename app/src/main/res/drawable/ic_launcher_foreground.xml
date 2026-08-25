@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Circle Outline -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 54,26 A 28,28 0 1 0 54,82 A 28,28 0 1 0 54,26 Z" />
+
+    <!-- Inner Central Circle Outline -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 54,42.5 A 11.5,11.5 0 1 0 54,65.5 A 11.5,11.5 0 1 0 54,42.5 Z" />
+
+    <!-- Pinwheel Dividing Tangent Lines -->
+    <!-- Top-Right Line: From inner circle top to outer circle right -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 54.0,42.5 L 79.5,42.5" />
+
+    <!-- Bottom-Left/Center Line: From inner circle right-bottom to outer circle bottom -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 64.0,59.8 L 51.2,81.9" />
+
+    <!-- Left-Top Line: From inner circle left-bottom to outer circle left-top -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M 44.0,59.8 L 31.3,37.6" />
+
+</vector>

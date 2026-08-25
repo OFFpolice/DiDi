@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">DiDi</string>
+    <string name="new_tab">Новая вкладка</string>
+    <string name="new_incognito_tab">Новая приватная вкладка</string>
+    <string name="close_tab">Закрыть вкладку</string>
+    <string name="ad_blocker">Блокировщик рекламы</string>
+    <string name="incognito">Инкогнито</string>
+    <string name="search_or_type_url">Поиск или адрес URL</string>
+    <string name="tabs">Вкладки</string>
+    <string name="bookmarks">Закладки</string>
+    <string name="history">История</string>
+    <string name="settings">Настройки</string>
+    <string name="search_engine">Поисковая система</string>
+</resources>
